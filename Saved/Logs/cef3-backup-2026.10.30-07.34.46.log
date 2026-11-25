@@ -1,6 +1,0 @@
-[9760:30520:1030/064015.252:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[9760:30520:1030/064015.357:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[9760:30520:1030/064112.998:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[9760:30520:1030/064118.079:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[9760:30520:1030/064123.088:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[9760:30520:1030/073446.641:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
