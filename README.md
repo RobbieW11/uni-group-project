@@ -1,2 +1,22 @@
-# uni-group-project
-This is the space where the University Year 3 Group Project code and work will be located. 
+# Group EA5 - University Online Escape Room Design Challenge Project - Design Led
+
+# Team (Group EA5 - Member List):
+1. Robbie - Project Manager
+2. Willow - Developer
+3. Michelle - Designer
+4. Manny - Designer
+5. Ellis - Designer
+6. James - Designer
+7. Jayden - Cyber Consultant
+
+# This is Challenge 7 - Escape Room Game Design Challenge project that features:
+- An abandoned aesthetic and ambience with worn and broken furniture and wallpaper.
+- An entity that chases the users once activated by finding and placing puzzle pictures on table.
+
+# How to Run / Play
+1. Download the tenant file in the submission.
+2. Run the tenant file, which should open the Unreal Engine game.
+
+# Built With
+* [Tool/Engine 1, e.g., Unity / HTML, CSS, JS / Twine]
+* [Tool/Engine 2]
