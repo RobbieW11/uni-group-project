@@ -3,8 +3,8 @@
 # Team (Group EA5 - Member List):
 1. Robbie - Project Manager
 2. Willow - Developer
-3. Michelle - Designer
-4. Manny - Designer
+3. Michelle (Juanita) - Designer
+4. Manny (Abdul) - Designer
 5. Ellis - Designer
 6. James - Designer
 7. Jayden - Cyber Consultant
