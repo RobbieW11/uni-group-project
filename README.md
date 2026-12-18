@@ -14,7 +14,7 @@
 - An entity that chases the users once activated by finding and placing puzzle pictures on table.
 
 # How to Run / Play
-1. Download the tenant file in the submission.
+1. Download the tenant file in the most up-to-date release verison.
 2. Run the tenant file, which should open the Unreal Engine game.
 
 # Controls
